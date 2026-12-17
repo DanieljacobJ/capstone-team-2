@@ -11,6 +11,7 @@ public class SellerDaoImpl implements SellerDao {
         items.add("Used Phone - Rs.5000");
         items.add("Old Laptop - Rs.15000");
         items.add("Study Table - Rs.1200");
+        items.add("Old Bicycle - Rs.2500");
     }
 
     public void addItem(String item) {
@@ -20,6 +21,13 @@ public class SellerDaoImpl implements SellerDao {
     public void viewItems() {
         for (String item : items) {
             System.out.println(item);
+        }
+    }
+
+    public void updateItem(String oldItem, String newItem) {
+        int index = items.indexOf(oldItem);
+        if (index != -1) {
+            items.set(index, newItem);
         }
     }
 
