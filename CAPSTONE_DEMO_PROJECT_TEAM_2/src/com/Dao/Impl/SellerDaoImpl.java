@@ -14,16 +14,19 @@ public class SellerDaoImpl implements SellerDao {
         items.add("Old Bicycle - Rs.2500");
     }
 
+    @Override
     public void addItem(String item) {
         items.add(item);
     }
 
+    @Override
     public void viewItems() {
         for (String item : items) {
             System.out.println(item);
         }
     }
 
+    @Override
     public void updateItem(String oldItem, String newItem) {
         int index = items.indexOf(oldItem);
         if (index != -1) {
@@ -31,6 +34,7 @@ public class SellerDaoImpl implements SellerDao {
         }
     }
 
+    @Override
     public void deleteItem(String item) {
         items.remove(item);
     }
