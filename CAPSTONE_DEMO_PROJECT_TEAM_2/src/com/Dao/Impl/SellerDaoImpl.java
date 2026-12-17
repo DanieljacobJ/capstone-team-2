@@ -43,6 +43,6 @@ public class SellerDaoImpl implements SellerDao {
     public void conflictTest(long id) {
         id = 0;
         id = id + 900;
-        id+=300;
+        id+=500;
     }
 }
