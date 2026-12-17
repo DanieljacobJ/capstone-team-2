@@ -34,4 +34,10 @@ public class SellerDaoImpl implements SellerDao {
     public void deleteItem(String item) {
         items.remove(item);
     }
+
+    @Override
+    public void conflictTest(long id) {
+        id=999;
+        id=id+id+id*3;
+    }
 }
