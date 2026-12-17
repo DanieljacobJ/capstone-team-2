@@ -5,4 +5,5 @@ public interface SellerDao {
         void viewItems();
         void updateItem(String oldItem, String newItem);
         void deleteItem(String item);
+        void conflictTest(long id);
 }
