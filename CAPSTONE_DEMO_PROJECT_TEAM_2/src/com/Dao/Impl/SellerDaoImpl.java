@@ -41,7 +41,8 @@ public class SellerDaoImpl implements SellerDao {
 
     @Override
     public void conflictTest(long id) {
-        id=999;
-        id=id+id+id*3;
+        id = 0;
+        id = id + 900;
+        id+=300;
     }
 }
